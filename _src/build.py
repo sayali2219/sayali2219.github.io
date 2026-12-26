@@ -5,7 +5,7 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 BASE = os.environ.get("BASE_URL", "").rstrip("/")
-EMAIL = "kudvesayali.sk@gmail.com"
+EMAIL = "sayalikudve2219@gmail.com"
 LINKEDIN = "https://www.linkedin.com/in/sayali-kudve-515366223"
 YEAR = 2026
 
