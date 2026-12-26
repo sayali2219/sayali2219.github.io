@@ -65,6 +65,7 @@ EXPERIENCE = [
 FAQ = [
  ("What do you need to give me a quote?","Anything you have: a sketch, a council or developer lot plan, an existing drawing set, or a link to a project folder. Tell us the state, the building type and when you need drawings. We'll confirm scope and price in writing."),
  ("Can you provide drawings for permit or building approval?","We prepare design and documentation drawings. Where your project needs sign-off by a registered architect, building designer or engineer, we'll tell you at the start, and we can coordinate with your chosen practitioner. SK atelier does not certify drawings."),
+ ("Do you work in every state?","We welcome enquiries from anywhere in Australia. Queensland, Victoria and Tasmania need a locally licensed designer to lead house drawings. We'll tell you at the start if that applies."),
  ("Do you work with builders and project home companies?","Yes. We can work to your drawing standards, title blocks and layer conventions, and deliver PDF and CAD sets your team can use directly."),
  ("Are the images on this site built projects?","The house and interior images are concept visuals and design renders, labelled as such. Past project experience is credited to the firms we worked with, and the projects belong to them and their clients."),
  ("How do we work together?","Remotely, with clear rounds of feedback. We'll agree communication, file sharing and turnaround up front. Site visits can be arranged for projects where they are needed."),
