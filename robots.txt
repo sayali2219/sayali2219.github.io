@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://www.artisanmate.com/sitemap.xml
+Sitemap: https://www.sayalikudve.com/sitemap.xml
