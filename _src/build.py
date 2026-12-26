@@ -69,7 +69,6 @@ FAQ = [
  ("Are the images on this site built projects?","The house and interior images are concept visuals and design renders, labelled as such. Past project experience is credited to the firms we worked with, and the projects belong to them and their clients."),
  ("How do we work together?","Remotely, with clear rounds of feedback. We'll agree communication, file sharing and turnaround up front. Site visits can be arranged for projects where they are needed."),
 ]
-STATES = ["NSW","VIC","QLD","SA","WA","TAS","ACT","NT"]
 
 def head(title, desc, page, og="assets/og-logo.jpg", extra="", base=""):
     page = "" if page == "index.html" else page
@@ -167,18 +166,17 @@ def jsonld():
     return f'<script type="application/ld+json">{json.dumps(d)}</script>'
 
 def form():
-    states = "".join(f'<option>{s}</option>' for s in STATES)
     return f'''
 <section class="section enquiry" id="enquiry">
  <div class="container enq-grid">
   <div class="enq-copy reveal">
-   <p class="eyebrow">Enquiry</p>
+   <p class="eyebrow">Quick enquiry</p>
    <h2>Tell us about your project</h2>
-   <p>Send what you have. We reply within one business day with questions and, where we can, a fixed-scope quote.</p>
+   <p>A line or two is enough, wherever you are in Australia. We reply within one business day with questions and, where we can, a fixed-scope quote.</p>
    <ul class="ticks">
     <li>Fixed scope, written before work starts</li>
     <li>PDF and CAD files for your builder or certifier</li>
-    <li>A copy of your enquiry lands in your inbox straight away</li>
+    <li>An email confirmation straight away</li>
    </ul>
    <p class="small">Prefer email? <a href="mailto:{EMAIL}">{EMAIL}</a></p>
   </div>
@@ -187,26 +185,16 @@ def form():
     <label>Your name<input name="name" autocomplete="name" required></label>
     <label>Email<input name="email" type="email" autocomplete="email" required></label>
    </div>
-   <div class="row">
-    <label>Phone <span class="opt">(optional)</span><input name="phone" type="tel" autocomplete="tel"></label>
-    <label>State<select name="state" required><option value="">Select</option>{states}<option>Other</option></select></label>
-   </div>
    <fieldset><legend>I am a</legend>
     <label class="chip"><input type="radio" name="audience" value="Builder / developer" required><span>Builder or developer</span></label>
     <label class="chip"><input type="radio" name="audience" value="Homeowner"><span>Homeowner</span></label>
     <label class="chip"><input type="radio" name="audience" value="Other"><span>Other</span></label>
    </fieldset>
-   <div class="row">
-    <label>What do you need?<select name="service" required><option value="">Select</option>
-     <option>Concept design</option><option>Working drawings</option><option>Wall framing documentation</option><option>3D visualisation</option><option>Kitchen / bath / laundry detailing</option><option>Interior concept</option><option>Not sure yet</option></select></label>
-    <label>When do you need it?<select name="timeframe"><option value="">Select</option><option>As soon as possible</option><option>Within 2 to 4 weeks</option><option>1 to 3 months</option><option>Just exploring</option></select></label>
-   </div>
-   <label>About the project<textarea name="message" rows="4" required placeholder="Building type, number of storeys, site notes, what stage you are at"></textarea></label>
-   <label>Link to plans or files <span class="opt">(optional)</span><input name="link" type="url" placeholder="Google Drive, Dropbox or similar"></label>
+   <label>How can we help?<textarea name="message" rows="3" required placeholder="What you need, and your suburb and state"></textarea></label>
    <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-   <label class="consent"><input type="checkbox" name="consent" required> I agree to SK atelier contacting me about this enquiry. <a href="privacy.html">Privacy</a></label>
    <button class="btn btn-lg" type="submit">Send enquiry</button>
    <p class="form-status" role="status" aria-live="polite"></p>
+   <p class="small form-note">We only use your details to reply to this enquiry. <a href="privacy.html">Privacy</a></p>
   </form>
  </div>
 </section>'''
@@ -306,7 +294,7 @@ def privacy():
     return head("Privacy | SK atelier","How SK atelier handles enquiry information.","privacy.html") + header("") + f'''
 <main id="main"><section class="page-hero"><div class="container narrow"><p class="eyebrow">Privacy</p><h1>Privacy notice</h1>
 <p class="lede">Short version: we only use your details to reply to your enquiry.</p>
-<h2 class="h3">What we collect</h2><p>The details you enter in the enquiry form: name, email, optional phone, state, project information and any link you choose to share.</p>
+<h2 class="h3">What we collect</h2><p>The details you enter in the enquiry form: your name, email, whether you are a builder, developer or homeowner, and your message.</p>
 <h2 class="h3">How we use it</h2><p>To reply to you, prepare a quote and manage the project if you go ahead. A copy of each enquiry is stored in a private spreadsheet in SK atelier's Google account, and an acknowledgement email is sent to you automatically. We do not sell your information or use it for unrelated marketing.</p>
 <h2 class="h3">Access and removal</h2><p>Email <a href="mailto:{EMAIL}">{EMAIL}</a> to see, correct or delete your information.</p>
 <h2 class="h3">Analytics</h2><p>This site does not set tracking cookies. If this changes, this page will be updated.</p>
