@@ -80,7 +80,7 @@ def head(title, desc, page, og="assets/og-logo.jpg", extra="", base=""):
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
-<script>if(location.protocol==="http:"&&/(^|\.)sayalikudve\.com$/.test(location.hostname))location.replace("https:"+location.href.slice(5));</script>
+<script>if(location.protocol==="http:"&&/(^|\\.)sayalikudve\\.com$/.test(location.hostname))location.replace("https:"+location.href.slice(5));</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {base}<title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
